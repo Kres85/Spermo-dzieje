@@ -1,0 +1,39 @@
+body {
+    font-family: arial, sans-serif;
+    background-color: #003399;
+}
+
+h1 {
+    color:darkred;
+    font-family: comic sans ms;
+}
+a {
+    color: #ccff00;
+}
+hr {
+    border: none;
+    height:2px;
+    background-color:black;
+}
+.Opis1 {
+    color:#ff00ff;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+}
+.Opis2 {
+    color:#40e0d0;
+}
+.Opis3 {
+    color:#fa8072;
+}
+.Opis4 {
+    color: #7fff00;
+}
+.Opis5 {
+    color: #fff600;
+}
+.obrazek1 {
+    display: block;
+    margin: auto;
+}
+   
